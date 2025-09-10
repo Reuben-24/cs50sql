@@ -1,0 +1,17 @@
+CREATE INDEX "enrollments_student_course_index" ON
+    "enrollments" ("student_id", "course_id");
+
+CREATE INDEX "enrollments_course_student_index" ON
+    "enrollments" ("course_id", "student_id");
+
+CREATE INDEX "courses_department_number_semester_index" ON
+    "courses" ("department", "number", "semester");
+
+CREATE INDEX "courses_semester_index" ON
+    "courses" ("semester", "id");
+
+CREATE INDEX "courses_title_semester_index" ON
+    "courses" ("title", "semester");
+
+CREATE INDEX "satisfies_course_id_requirement_id_index" ON
+    "satisfies" ("course_id", "requirement_id");
